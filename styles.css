@@ -896,6 +896,18 @@ font-weight: 200;
   letter-spacing: -0.05em;
   text-transform: lowercase;
 }
+@media (min-width: 769px) {
+  .project-text h1 {
+    font-size: 40px;
+  }
+
+  .project-text p:not(.project-meta),
+  .info-intro p {
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+  }
+}
 @media (max-width: 768px) {
 
   .project-page {
