@@ -34,6 +34,7 @@ body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  }
 }
 
 img {
@@ -55,8 +56,8 @@ a {
 }
 
 .meta {
-  font-family: "Inter", sans-serif;
-  font-weight: 200;
+font-family: "Inter", sans-serif;
+font-weight: 200;
   font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -78,13 +79,13 @@ a {
     transform: translateY(0);
   }
 }
-
+ 
 /* -------------------------------------------------------- Custom cursor */
-
+ 
 .cursor {
   display: none;
 }
-
+ 
 /* -------------------------------------------------------------- Header */
 
 .site-header {
@@ -439,7 +440,7 @@ a {
 .info-intro p {
   margin-top: 60px;
   max-width: 650px;
-  font-size: 20px;
+  font-size: 32px;
   line-height: 1.3;
   letter-spacing: -0.03em;
 }
@@ -589,7 +590,7 @@ a {
 
 
 .project-text h1{
-    font-size:clamp(36px, 3.5vw, 56px);
+    font-size:clamp(72px, 8vw, 140px);
     font-weight:700;
     letter-spacing:-0.06em;
     line-height:0.9;
@@ -608,7 +609,7 @@ a {
 
 
 .project-text p:last-child{
-    font-size:18px;
+    font-size:32px;
     line-height:1.3;
     letter-spacing:-0.03em;
 }
@@ -702,15 +703,12 @@ a {
 /* Numbers */
 
 .form-field label {
-  padding-top: 6px;
-
+  padding-top: 0;
   font-family: "Inter", sans-serif;
-  font-weight: 200;
-  font-size: 11px;
-  line-height: 1;
-
-  letter-spacing: 0.08em;
-
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
   color: rgba(255,255,255,0.4);
 }
 
@@ -845,9 +843,15 @@ a {
 
 
 /* Shared */
-
 .info-details .meta {
   opacity: 0.5;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  text-transform: none;
+}
 }
 
 .info-details a {
@@ -872,7 +876,6 @@ a {
 .form-success.visible {
   display: block;
 }
-
 .info-page .info-details .meta,
 .info-page .form-field label,
 .info-page .form-field input,
@@ -893,7 +896,6 @@ a {
   letter-spacing: -0.05em;
   text-transform: lowercase;
 }
-
 @media (max-width: 768px) {
 
   .project-page {
@@ -1014,22 +1016,4 @@ a {
     max-width: 100%;
   }
 }
-}
-}
-
-/* ------------------------------------------------ Tailles ordinateur */
-
-@media (min-width: 769px) {
-  /* Titres des projets */
-  .project-text h1 {
-    font-size: 40px;
-  }
-
-  /* Textes explicatifs : projets + info */
-  .project-text p:not(.project-meta),
-  .info-intro p {
-    font-size: 16px;
-    line-height: 1.4;
-    letter-spacing: -0.02em;
-  }
 }
