@@ -35,7 +35,7 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
   }
-}
+
 
 img {
   display: block;
@@ -852,7 +852,6 @@ font-weight: 200;
   line-height: 1.2;
   text-transform: none;
 }
-}
 
 .info-details a {
   transition: opacity 300ms var(--ease);
@@ -1027,5 +1026,4 @@ font-weight: 200;
     width: 100%;
     max-width: 100%;
   }
-}
 }
