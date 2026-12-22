@@ -909,6 +909,26 @@ font-weight: 200;
 .form-success.visible {
   display: block;
 }
+.info-page .info-details .meta,
+.info-page .form-field label,
+.info-page .form-field input,
+.info-page .form-field textarea {
+  padding-top: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  text-transform: none;
+}
+
+.info-page .contact-form button {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  text-transform: lowercase;
+}
 @media (max-width: 768px) {
 
   .project-page {
