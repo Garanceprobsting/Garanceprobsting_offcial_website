@@ -63,7 +63,8 @@ a {
 }
 
 .meta {
-  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+font-family: "Inter", sans-serif;
+font-weight: 200;
   font-size: 14px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -737,7 +738,8 @@ a {
 .form-field label {
   padding-top: 6px;
 
-  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
+ font-family: "Inter", sans-serif;
+font-weight: 200;
   font-size: 11px;
   line-height: 1;
 
