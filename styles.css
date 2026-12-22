@@ -222,32 +222,78 @@ font-weight: 200;
   margin-top: 0;
 }
 
+/* Images éparpillées, accueil : tout sur un écran */
+.hero {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100dvh;
+  min-height: 0;
+}
+
+.marquee {
+  position: relative;
+}
+
+.marquee-track {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.marquee-track a {
+  position: absolute;
+  display: block;
+  height: auto;
+}
+
+.marquee-card {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.marquee-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.marquee ~ .copyright {
+  position: absolute;
+  top: calc(100dvh - 28px);
+  left: 0;
+  margin: 0;
+  padding: 0;
+}
+
 /* Ordinateur */
-.marquee-track a[href="polaris.html"] { left: 6.25%; top: 14.44%; width: 18.06%; height: 18.33% }
-.marquee-track a[href="madeleine.html"] { left: 42.36%; top: 10.67%; width: 11.81%; height: 26.56%; }
-.marquee-track a[href="septstool.html"] { left: 83.33%; top: 13.33%; width: 10.42%; height: 23.33%; }
-.marquee-track a[href="tactileties.html"] { left: 13.19%; top: 44.44%; width: 11.81%; height: 26.56%; }
-.marquee-track a[href="withinreach.html"] { left: 65.28%; top: 41.11%; width: 11.81%; height: 26.56%;}
-.marquee-track a[href="kaurnachair.html"] { left: 32.64%; top: 65.56%; width: 12.5%; height: 28.11%; }
-.marquee-track a[href="nyc.html"] { left: 55.56%; top: 75.56%; width: 18.06%; height: 18.33%; }
-.marquee-track a[href="l'oiseau.html"] { left: 85.42%; top: 62.22%; width: 10.42%; height: 23.44%; }
+.marquee-track a[href="polaris.html"] { left: 6.25%; top: 14.44%; width: min(18.06vw, 28.89dvh); aspect-ratio: 260 / 165; }
+.marquee-track a[href="madeleine.html"] { left: 42.36%; top: 10.67%; width: min(11.81vw, 18.89dvh); aspect-ratio: 170 / 239; }
+.marquee-track a[href="septstool.html"] { left: 83.33%; top: 13.33%; width: min(10.42vw, 16.67dvh); aspect-ratio: 150 / 210; }
+.marquee-track a[href="tactileties.html"] { left: 13.19%; top: 44.44%; width: min(11.81vw, 18.89dvh); aspect-ratio: 170 / 239; }
+.marquee-track a[href="withinreach.html"] { left: 65.28%; top: 41.11%; width: min(11.81vw, 18.89dvh); aspect-ratio: 170 / 239; }
+.marquee-track a[href="kaurnachair.html"] { left: 32.64%; top: 65.56%; width: min(12.5vw, 20dvh); aspect-ratio: 180 / 253; }
+.marquee-track a[href="nyc.html"] { left: 55.56%; top: 75.56%; width: min(18.06vw, 28.89dvh); aspect-ratio: 260 / 165; }
+.marquee-track a[href="l'oiseau.html"] { left: 85.42%; top: 62.22%; width: min(10.42vw, 16.67dvh); aspect-ratio: 150 / 211; }
 
 /* Portable */
 @media (max-width: 768px) {
-  .marquee-track {
-    aspect-ratio: 390 / 1220;
-  }
   .logo-bouncer {
     width: 170px;
   }
-  .marquee-track a[href="polaris.html"] { left: 6.15%; top: 8.2%; width: width: 33.33%; height: 15%; }
-  .marquee-track a[href="madeleine.html"] { left: 60.51%; top: 13.93%; width: 33.33%; height: 15%; }
-  .marquee-track a[href="septstool.html"] { left: 12.82%; top: 23.77%; width: 33.33%; height: 14.92%; }
-  .marquee-track a[href="tactileties.html"] { left: 51.28%; top: 35.25%; width: 38.46%; height: 17.3%; }
-  .marquee-track a[href="withinreach.html"] { left: 6.15%; top: 45.9%; 48.72%; height: 9.84%; }
-  .marquee-track a[href="kaurnachair.html"] { left: 53.85%; top: 58.2%; width: 35.9%; height: 16.15%; }
-  .marquee-track a[href="nyc.html"] { left: 6.15%; top: 67.21%; width: 41.03%; height: 8.52%; }
-  .marquee-track a[href="l'oiseau.html"] { left: 23.08%; top: 79.51%; width: 35.9%; height: 16.15%; }
+  .site-header .site-nav {
+    gap: 20px;
+  }
+  .marquee-track a[href="polaris.html"] { left: 6.15%; top: 13.71%; width: min(38.46vw, 21.43dvh); aspect-ratio: 150 / 94; }
+  .marquee-track a[href="madeleine.html"] { left: 66.67%; top: 15.71%; width: min(23.08vw, 12.86dvh); aspect-ratio: 90 / 126; }
+  .marquee-track a[href="septstool.html"] { left: 15.38%; top: 30.71%; width: min(22.05vw, 12.29dvh); aspect-ratio: 86 / 120; }
+  .marquee-track a[href="tactileties.html"] { left: 55.38%; top: 37.43%; width: min(24.62vw, 13.71dvh); aspect-ratio: 96 / 135; }
+  .marquee-track a[href="withinreach.html"] { left: 6.15%; top: 51.43%; width: min(21.03vw, 11.71dvh); aspect-ratio: 82 / 115; }
+  .marquee-track a[href="kaurnachair.html"] { left: 69.74%; top: 60%; width: min(23.08vw, 12.86dvh); aspect-ratio: 90 / 127; }
+  .marquee-track a[href="nyc.html"] { left: 6.15%; top: 72.14%; width: min(35.9vw, 20dvh); aspect-ratio: 140 / 90; }
+  .marquee-track a[href="l'oiseau.html"] { left: 46.15%; top: 76.43%; width: min(21.54vw, 12dvh); aspect-ratio: 84 / 118; }
 }
 .radius-a,
 .radius-b,
