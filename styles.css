@@ -34,13 +34,6 @@ body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
-}
-
-@media (pointer: fine) {
-  body,
-  a,
-  button {
-    cursor: none;
   }
 }
 
