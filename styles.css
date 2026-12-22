@@ -183,47 +183,27 @@ font-weight: 200;
   color: var(--meta);
 }
 
-/* ------------------------------------------------------------- Marquee */
-
 .marquee {
-  overflow: hidden;
-  padding: 0;
+  padding: 0 24px 24px;
   scroll-margin-top: 80px;
 }
 
 .marquee-track {
-  display: flex;
-  gap: 0;
-  width: max-content;
-  padding-right: 0;
-  animation: marquee 30s linear infinite;
-}
-
-
-@keyframes marquee {
-  from {
-    transform: translate3d(0, 0, 0);
-  }
-  to {
-    transform: translate3d(-50%, 0, 0);
-  }
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
 }
 
 .marquee-card {
-  flex: 0 0 auto;
-  width: 320px;
+  display: block;
   aspect-ratio: 5 / 7;
   overflow: hidden;
 }
+
 .marquee-card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 700ms var(--ease);
-}
-
-.marquee-card:hover img {
-  transform: scale(1.03);
 }
 .radius-a,
 .radius-b,
@@ -333,7 +313,7 @@ font-weight: 200;
 
 @media (max-width: 768px) {
   .marquee-card {
-    width: 240px;
+    width: auto;
   }
   .statement p {
     font-size: 20px;
