@@ -307,87 +307,8 @@ font-weight: 200;
   .marquee-track a[href="nyc.html"] { left: 6.15%; top: 72.14%; width: min(35.9vw, 20dvh); aspect-ratio: 140 / 90; }
   .marquee-track a[href="l'oiseau.html"] { left: 46.15%; top: 76.43%; width: min(21.54vw, 12dvh); aspect-ratio: 84 / 118; }
 }
-/* Étiquette au survol, accueil */
-.marquee-track a {
-  overflow: visible;
-}
 
-.etiquette {
-  display: none;
-}
 
-@media (hover: hover) {
-  .marquee-track a:hover,
-  .marquee-track a:focus-visible {
-    z-index: 2;
-  }
-
-  .etiquette {
-    display: block;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    padding: 10px;
-    background: rgba(225, 225, 225, 0.5);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
-    color: #85CED1;
-    font-family: "Inter", sans-serif;
-    font-size: 10px;
-    font-weight: 300;
-    line-height: 1.4;
-    letter-spacing: 0;
-    text-align: center;
-    pointer-events: none;
-    clip-path: inset(0 0 100% 0);
-    transform-origin: top;
-    transition: clip-path 600ms ease;
-  }
-
-  .etiquette strong {
-    display: block;
-    font-weight: 300;
-  }
-
-  .etiquette .droite {
-    display: block;
-    margin-top: 8px;
-    text-align: right;
-  }
-
-  .etiquette .gauche {
-    display: block;
-    margin: 10px 0;
-    text-align: left;
-  }
-
-  /* Images du bas : l'étiquette sort au-dessus */
-  .marquee-track a[href="kaurnachair.html"] > .etiquette,
-  .marquee-track a[href="nyc.html"] > .etiquette,
-  .marquee-track a[href="l'oiseau.html"] > .etiquette {
-    top: auto;
-    bottom: 100%;
-    transform-origin: bottom;
-    clip-path: inset(100% 0 0 0);
-  }
-
-  .marquee-track a:hover > .etiquette,
-  .marquee-track a:focus-visible > .etiquette {
-    clip-path: inset(0);
-    transition: clip-path 1300ms cubic-bezier(0.3, 0.7, 0.2, 1);
-    animation: etiquette-balance 2400ms ease-in-out;
-  }
-}
-
-/* Léger balancement, comme un vrai tissu */
-@keyframes etiquette-balance {
-  0% { transform: skewX(0deg); }
-  25% { transform: skewX(3deg); }
-  50% { transform: skewX(-1.8deg); }
-  75% { transform: skewX(0.8deg); }
-  100% { transform: skewX(0deg); }
-}
 .radius-a,
 .radius-b,
 .radius-c {
