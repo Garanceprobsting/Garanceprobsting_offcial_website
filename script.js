@@ -118,6 +118,9 @@ window.addEventListener("pageshow", function (e) {
     page.classList.remove("intro-ouverte");
     return;
   }
+  if (!page.classList.contains("intro-ouverte")) {
+    intro.remove();
+    return;
   }
 
   /* Les vidéos s'enchaînent en boucle */
