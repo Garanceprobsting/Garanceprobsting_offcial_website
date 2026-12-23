@@ -957,17 +957,84 @@ font-weight: 200;
 .form-success.visible {
   display: block;
 }
+/* Page Info : une seule typo, 3 colonnes alignées */
+.info-page .info-intro {
+  max-width: none;
+}
+
+.info-page .info-layout,
+.info-page .info-lists,
+.info-page .info-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  align-items: start;
+  width: 100%;
+}
+
+.info-page .info-lists,
+.info-page .info-details {
+  margin-top: 120px;
+}
+
+.info-page .info-text {
+  grid-column: span 2;
+  max-width: 650px;
+}
+
+.info-page .portrait {
+  transform: none;
+  margin: 0;
+}
+
+.info-page .info-intro p,
+.info-page .info-lists h2,
+.info-page .info-lists p,
 .info-page .info-details .meta,
+.info-page .info-socials p,
 .info-page .form-field label,
 .info-page .form-field input,
-.info-page .form-field textarea {
-  padding-top: 0;
+.info-page .form-field textarea,
+.info-page .form-success {
+  margin: 0;
+  padding: 0;
   font-family: "Inter", sans-serif;
-  font-size: 20px;
+  font-size: 16px;
   font-weight: 400;
-  letter-spacing: -0.03em;
-  line-height: 1.2;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
   text-transform: none;
+}
+
+.info-page .info-lists h2,
+.info-page .info-details .meta {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.info-page .info-lists p {
+  margin-bottom: 6px;
+}
+
+.info-page .contact-form form {
+  margin-top: 0;
+}
+
+.info-page .form-success {
+  margin-top: 20px;
+}
+
+/* Privacy Policy + Legal Notice : petits, comme le copyright */
+.info-page .info-legal {
+  gap: 0;
+}
+
+.info-page .info-details .info-legal .meta {
+  position: relative;
+  top: 1.5px;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 22.4px;
 }
 
 .info-page .contact-form button {
@@ -976,6 +1043,29 @@ font-weight: 200;
   font-weight: 700;
   letter-spacing: -0.05em;
   text-transform: lowercase;
+}
+
+@media (max-width: 768px) {
+  .info-page .info-layout,
+  .info-page .info-lists,
+  .info-page .info-details {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 60px;
+  }
+
+  .info-page .info-layout {
+    gap: 30px;
+  }
+
+  .info-page .info-lists,
+  .info-page .info-details {
+    margin-top: 60px;
+  }
+
+  .info-page .info-text {
+    grid-column: auto;
+  }
+}
 }
 @media (min-width: 769px) {
   .project-text h1 {
