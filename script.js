@@ -104,3 +104,9 @@ if (contactForm) {
     }
   });
 }
+window.addEventListener("pageshow", function (e) {
+  if (!e.persisted) return;
+  document.querySelectorAll("body > *").forEach(function (el) {
+    el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 800, easing: "ease" });
+  });
+});
