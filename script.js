@@ -114,10 +114,10 @@ window.addEventListener("pageshow", function (e) {
 (function () {
   const page = document.documentElement;
   const intro = document.getElementById("intro");
-  if (!intro) return;
-  if (!page.classList.contains("intro-ouverte")) {
-    intro.remove();
+  if (!intro) {
+    page.classList.remove("intro-ouverte");
     return;
+  }
   }
 
   /* Les vidéos s'enchaînent en boucle */
