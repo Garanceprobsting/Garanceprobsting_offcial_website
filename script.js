@@ -110,3 +110,64 @@ window.addEventListener("pageshow", function (e) {
     el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 800, easing: "ease" });
   });
 });
+/* Page d'intro */
+(function () {
+  const page = document.documentElement;
+  const intro = document.getElementById("intro");
+  if (!intro) return;
+  if (!page.classList.contains("intro-ouverte")) {
+    intro.remove();
+    return;
+  }
+
+  /* Les vidéos s'enchaînent en boucle */
+  const videos = Array.from(intro.querySelectorAll("video"));
+  if (videos.length === 1) videos[0].loop = true;
+  videos.forEach(function (video, i) {
+    video.addEventListener("ended", function () {
+      if (videos.length === 1) return;
+      const suivante = videos[(i + 1) % videos.length];
+      suivante.currentTime = 0;
+      suivante.play().catch(function () {});
+      video.classList.remove("active");
+      suivante.classList.add("active");
+    });
+  });
+
+  /* Clic : le nom glisse en haut à gauche, le site apparaît en fondu */
+  const bouton = document.getElementById("intro-bouton");
+  const nom = document.getElementById("intro-nom");
+  const logo = document.querySelector(".site-header .logo");
+
+  bouton.addEventListener("click", function () {
+    bouton.disabled = true;
+    try { sessionStorage.setItem("intro-vue", "oui"); } catch (e) {}
+
+    const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const duree = calme ? 0 : 1500;
+    const a = nom.getBoundingClientRect();
+    const b = logo.getBoundingClientRect();
+    const taille = b.width / a.width;
+    const x = b.left - a.left;
+    const y = b.top + b.height / 2 - a.top - (a.height * taille) / 2;
+
+    page.classList.replace("intro-ouverte", "intro-sortie");
+
+    intro.querySelectorAll(".intro-fondu").forEach(function (el) {
+      el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: duree * 0.6, easing: "ease", fill: "forwards" });
+    });
+    document.querySelectorAll(".site-header, main").forEach(function (el) {
+      el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: duree * 0.7, delay: duree * 0.3, easing: "ease", fill: "backwards" });
+    });
+    nom.animate(
+      [
+        { transform: "none", color: "#ffffff" },
+        { transform: "translate(" + x + "px, " + y + "px) scale(" + taille + ")", color: "#000000" }
+      ],
+      { duration: duree, easing: "cubic-bezier(0.65, 0, 0.2, 1)", fill: "forwards" }
+    ).onfinish = function () {
+      page.classList.remove("intro-sortie");
+      intro.remove();
+    };
+  });
+})();
