@@ -126,6 +126,17 @@ window.addEventListener("pageshow", function (e) {
   /* Les vidéos s'enchaînent en boucle */
   const videos = Array.from(intro.querySelectorAll("video"));
   if (videos.length === 1) videos[0].loop = true;
+  
+  /* Portable : lance la vidéo, ou réessaie dès que l'écran est touché */
+  function lancerVideo() {
+    const video = intro.querySelector("video.active");
+    if (!video) return;
+    video.muted = true;
+    video.play().catch(function () {});
+  }
+  lancerVideo();
+  document.addEventListener("touchend", lancerVideo, { once: true });
+  document.addEventListener("click", lancerVideo, { once: true });
   videos.forEach(function (video, i) {
     video.addEventListener("ended", function () {
       if (videos.length === 1) return;
