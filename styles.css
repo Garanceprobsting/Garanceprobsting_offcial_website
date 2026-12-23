@@ -1173,7 +1173,6 @@ font-weight: 200;
     grid-column: auto;
   }
 }
-}
 @media (min-width: 769px) {
   .project-text h1 {
         font-size: 24px;
