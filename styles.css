@@ -46,7 +46,19 @@ a {
   color: inherit;
   text-decoration: none;
 }
+/* Apparition en fondu */
+@keyframes page-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
 
+body > * {
+  animation: page-fade 800ms ease;
+}
 /* --------------------------------------------------------------- Helpers */
 
 .display {
