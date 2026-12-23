@@ -123,14 +123,14 @@ body > * {
 
 .intro-logo {
   position: relative;
-  width: min(340px, 60vw);
+  width: 130px;
   filter: invert(1);
   mix-blend-mode: screen;
 }
 
 .intro-texte {
   position: relative;
-  font-size: clamp(26px, 3.4vw, 52px);
+  font-size: 24px;
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.05em;
