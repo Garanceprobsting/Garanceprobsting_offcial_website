@@ -307,6 +307,29 @@ font-weight: 200;
   .marquee-track a[href="nyc.html"] { left: 6.15%; top: 72.14%; width: min(35.9vw, 20dvh); aspect-ratio: 140 / 90; }
   .marquee-track a[href="l'oiseau.html"] { left: 46.15%; top: 76.43%; width: min(21.54vw, 12dvh); aspect-ratio: 84 / 118; }
 }
+<!-- withinreach.html -->
+<span class="etiquette"><strong>Within Reach</strong><span class="droite">Year<br>Door handles</span><span class="gauche">Material 1<br>Material 2<br>Material 3</span>Made in France</span>
+
+<!-- madeleine.html -->
+<span class="etiquette"><strong>Madeleine</strong><span class="droite">Year<br>Table lamp</span><span class="gauche">Material 1<br>Material 2<br>Material 3</span>Made in France</span>
+
+<!-- septstool.html -->
+<span class="etiquette"><strong>Sept Stool</strong><span class="droite">Year<br>Stool</span><span class="gauche">Material 1<br>Material 2<br>Material 3</span>Made in France</span>
+
+<!-- nyc.html -->
+<span class="etiquette"><strong>New-York City Water Towers</strong><span class="droite">Year<br>Series</span><span class="gauche">Material 1<br>Material 2<br>Material 3</span>Made in France</span>
+
+<!-- tactileties.html -->
+<span class="etiquette"><strong>Tactile Ties</strong><span class="droite">Year<br>Object</span><span class="gauche">Material 1<br>Material 2<br>Material 3</span>Made in France</span>
+
+<!-- polaris.html -->
+<span class="etiquette"><strong>Polaris</strong><span class="droite">Year<br>Hat rack</span><span class="gauche">Material 1<br>Material 2<br>Material 3</span>Made in France</span>
+
+<!-- kaurnachair.html -->
+<span class="etiquette"><strong>Kaurna Chair</strong><span class="droite">Year<br>Chair</span><span class="gauche">Material 1<br>Material 2<br>Material 3</span>Made in France</span>
+
+<!-- l'oiseau.html -->
+<span class="etiquette"><strong>L'oiseau</strong><span class="droite">Year<br>Carafe</span><span class="gauche">Material 1<br>Material 2<br>Material 3</span>Made in France</span>
 .radius-a,
 .radius-b,
 .radius-c {
